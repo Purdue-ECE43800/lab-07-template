@@ -14,12 +14,9 @@ evaluation.
 
 1. Git clone the repository.
 
-2. Lab instructions can be found in [`lab7_instructions.pdf`](lab7_instructions.pdf), but the
-   [`lab7_report.ipynb`](lab7_report.ipynb) should be your primary reference.
+2. Open a new Terminal, run the command `jupyter notebook` and open `lab7_report.ipynb`.
 
-3. Open a new Terminal, run the command `jupyter notebook` and open `lab7_report.ipynb`.
-
-4. Complete the lab report `lab7_report.ipynb`.
+3. Complete the lab report `lab7_report.ipynb`.
 
 ## Special Instructions
 
